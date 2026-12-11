@@ -191,6 +191,119 @@
             </div>
 
             <div class="publication-list">
+              <article class="publication" id="trajrisk">
+                <div class="publication-visual">
+                  <img
+                    src="images/trajrisk-framework.png"
+                    alt="TrajRisk architecture: four time-scale branches pass messages along directed transitions and combine their outputs into a per-cell trajectory score"
+                    width="3036"
+                    height="1914"
+                    loading="lazy"
+                  >
+                </div>
+
+                <div class="publication-copy">
+                  <h3>
+                    <a
+                      href="https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1"
+                      target="_blank"
+                      rel="noreferrer"
+                    >Treatment-aware multiscale graph neural networks for
+                    trajectory-informed risk propagation in single-cell
+                    transcriptomics</a>
+                  </h3>
+                  <p class="authors">
+                    <strong>F. O. Igwezeke</strong>, C. A. Onyeto
+                  </p>
+                  <p class="venue">
+                    bioRxiv preprint · Manuscript under review at
+                    <em>PLOS Computational Biology</em> · 2026
+                  </p>
+                  <p class="contribution">
+                    TrajRisk learns directed transitions between sampling
+                    times to place hepatocytes along a reference trajectory
+                    of liver injury and recovery after acetaminophen exposure.
+                    We test how those scores transfer across mouse cohorts
+                    and to human liver data.
+                  </p>
+
+                  <div class="publication-actions">
+                    <a
+                      href="https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1"
+                      target="_blank"
+                      rel="noreferrer"
+                    >Preprint</a>
+                    <a
+                      href="https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1.full.pdf"
+                      target="_blank"
+                      rel="noreferrer"
+                    >PDF</a>
+                    <a
+                      href="https://doi.org/10.64898/2026.12.08.772281"
+                      target="_blank"
+                      rel="noreferrer"
+                    >DOI</a>
+                    <a
+                      href="https://github.com/favourigwezeke/TrajRisk"
+                      target="_blank"
+                      rel="noreferrer"
+                    >Code</a>
+                    <a
+                      href="images/trajrisk-framework.png"
+                      target="_blank"
+                      rel="noreferrer"
+                    >Figure</a>
+
+                    <details>
+                      <summary>Bib</summary>
+                      <div class="detail-panel detail-panel--code">
+                        <p class="detail-label">BibTeX</p>
+                        <pre>@article{igwezeke2026treatmentaware,
+  title   = {Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics},
+  author  = {Igwezeke, Favour O. and Onyeto, Collins A.},
+  journal = {bioRxiv},
+  year    = {2026},
+  month   = dec,
+  note    = {Preprint},
+  doi     = {10.64898/2026.12.08.772281},
+  url     = {https://doi.org/10.64898/2026.12.08.772281}
+}</pre>
+                      </div>
+                    </details>
+
+                    <details>
+                      <summary>Abstract</summary>
+                      <div class="detail-panel">
+                        <p class="detail-label">Abstract</p>
+                        <p>
+                          Single-cell profiles capture how hepatocytes respond
+                          to acetaminophen, but it remains difficult to connect
+                          the states observed during injury and recovery. We
+                          developed TrajRisk to learn directed transition
+                          graphs between successive sampling times and
+                          integrate gene expression across these graphs with a
+                          multiscale graph neural network. The resulting score
+                          estimates a hepatocyte’s position along a mouse
+                          injury–recovery reference. At 24 h, TrajRisk had
+                          higher average precision for identifying cells with
+                          elevated pseudotime than an expression-only model.
+                          Performance varied across external mouse cohorts.
+                          Scores from a mouse-trained model distinguished human
+                          donors with acetaminophen-associated acute liver
+                          failure from healthy donors. The associated gene
+                          signature was enriched along mouse injury boundaries.
+                          Graph flux identified a candidate 24–48 h recovery
+                          gateway connecting states associated with persistent
+                          compensation to states closer to recovery. TrajRisk
+                          prioritizes transitions and gene programs for
+                          experimental studies of liver repair.
+                        </p>
+                      </div>
+                    </details>
+                  </div>
+                </div>
+              </article>
+
               <article class="publication" id="morpha">
                 <div class="publication-visual">
                   <img
@@ -699,6 +812,23 @@
                 <h2>News</h2>
               </div>
               <div class="news-list">
+                <article>
+                  <time datetime="2026-12">Dec 2026</time>
+                  <p>
+                    Our <a
+                      href="https://doi.org/10.64898/2026.12.08.772281"
+                      target="_blank"
+                      rel="noreferrer"
+                    >TrajRisk preprint</a> is finally live on bioRxiv! 🎉 We use
+                    treatment-aware graph neural networks to model liver injury
+                    and recovery trajectories from single-cell data. The manuscript
+                    is currently under review at <a
+                      href="https://journals.plos.org/ploscompbiol/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >PLOS Computational Biology</a>.
+                  </p>
+                </article>
                 <article>
                   <time datetime="2026-11">Nov 2026</time>
                   <p>
