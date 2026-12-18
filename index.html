@@ -933,6 +933,45 @@
                 <p class="section-kicker">Updates</p>
                 <h2>News</h2>
               </div>
+              <!-- News categories: paper, presentation, award, service, hackathon. -->
+              <svg
+                width="0" height="0"
+                aria-hidden="true" focusable="false"
+                style="position: absolute; overflow: hidden"
+              >
+                <defs>
+                  <symbol id="news-glyph-paper" viewBox="0 0 20 20">
+                    <rect width="20" height="20" rx="5" fill="#dbe8de"></rect>
+                    <g fill="none" stroke="#15583f" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 4.5h5l3 3v8H6z M11 4.5v3h3 M8 10h4 M8 12.5h4"></path>
+                    </g>
+                  </symbol>
+                  <symbol id="news-glyph-presentation" viewBox="0 0 20 20">
+                    <rect width="20" height="20" rx="5" fill="#e3e9f6"></rect>
+                    <g fill="none" stroke="#34527e" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4.5" y="5" width="11" height="7.5" rx=".8"></rect><path d="M10 12.5v2.25 M7.5 15.5l2.5-1 2.5 1 M7.25 9.75l1.75-1.5 1.3 1.15 2.4-1.9"></path>
+                    </g>
+                  </symbol>
+                  <symbol id="news-glyph-award" viewBox="0 0 20 20">
+                    <rect width="20" height="20" rx="5" fill="#f7ebce"></rect>
+                    <g fill="none" stroke="#79510e" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 4.75h6V9a3 3 0 0 1-6 0V4.75z M7 6H4.75v1a2.5 2.5 0 0 0 2.4 2.5 M13 6h2.25v1a2.5 2.5 0 0 1-2.4 2.5 M10 12v3.25 M7.5 15.25h5"></path>
+                    </g>
+                  </symbol>
+                  <symbol id="news-glyph-service" viewBox="0 0 20 20">
+                    <rect width="20" height="20" rx="5" fill="#efe5ef"></rect>
+                    <g fill="none" stroke="#6f3c63" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="8" cy="7" r="1.8"></circle><path d="M4.7 14.75v-1.1a3.3 3.3 0 0 1 6.6 0v1.1 M12.5 5.25a1.8 1.8 0 1 1 0 3.6 M13.2 10.5a3.2 3.2 0 0 1 2.1 3.05v1.2"></path>
+                    </g>
+                  </symbol>
+                  <symbol id="news-glyph-hackathon" viewBox="0 0 20 20">
+                    <rect width="20" height="20" rx="5" fill="#ddedf0"></rect>
+                    <g fill="none" stroke="#216170" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 7l-3 3 3 3 M13 7l3 3-3 3 M11 6l-2 8"></path>
+                    </g>
+                  </symbol>
+                </defs>
+              </svg>
               <div class="news-list">
                 <article id="relational-support-preprint-news">
                   <time datetime="2026-12">
@@ -942,12 +981,7 @@
                       aria-hidden="true" focusable="false"
                       style="vertical-align: -3px; margin-right: 4px"
                     >
-                      <rect width="20" height="20" rx="5" fill="var(--forest-soft, #dbe8de)"></rect>
-                      <path
-                        d="M6 4.5h5l3 3v8H6z M11 4.5v3h3 M8 10h4 M8 12.5h4"
-                        fill="none" stroke="var(--forest, #15583f)"
-                        stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"
-                      ></path>
+                      <use href="#news-glyph-paper" width="20" height="20"></use>
                     </svg>Dec 2026
                   </time>
                   <p>
@@ -955,12 +989,21 @@
                       href="https://arxiv.org/abs/2612.28193"
                       target="_blank"
                       rel="noreferrer"
-                    >Mechanism or Memorisation?</a> is now on arXiv.
+                    >Mechanism or Memorisation?</a> is now on arXiv. 🎉
                     We’re planning a journal extension for 2027.
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-12">Dec 2026</time>
+                  <time datetime="2026-12">
+                    <svg
+                      class="news-icon news-icon--paper"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-paper" width="20" height="20"></use>
+                    </svg>Dec 2026
+                  </time>
                   <p>
                     Our <a
                       href="https://doi.org/10.64898/2026.12.08.772281"
@@ -977,7 +1020,16 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-11">Nov 2026</time>
+                  <time datetime="2026-11">
+                    <svg
+                      class="news-icon news-icon--hackathon"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-hackathon" width="20" height="20"></use>
+                    </svg>Nov 2026
+                  </time>
                   <p>
                     Our CaresAI team was selected among the top five of 13 teams
                     for the
@@ -990,14 +1042,23 @@
                       href="https://2026.genedis.org/"
                       target="_blank"
                       rel="noreferrer"
-                    >GeNeDis 2026</a>. I presented
+                    >GeNeDis 2026</a>. 🙌 I presented
                     <a href="#omicstrace-genedis2026-talk">OmicsTrace</a>, our
                     reproducible framework for testing molecular candidates in
                     lung cancer and rheumatoid arthritis.
                   </p>
                 </article>
                <article>
-                  <time datetime="2026-10">Oct 2026</time>
+                  <time datetime="2026-10">
+                    <svg
+                      class="news-icon news-icon--award"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-award" width="20" height="20"></use>
+                    </svg>Oct 2026
+                  </time>
                   <p>
                     I received a
                     <a
@@ -1009,7 +1070,16 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-09">Sep 2026</time>
+                  <time datetime="2026-09">
+                    <svg
+                      class="news-icon news-icon--paper"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-paper" width="20" height="20"></use>
+                    </svg>Sep 2026
+                  </time>
                   <p>
                     Our paper
                     <a
@@ -1026,7 +1096,16 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-09">Sep 2026</time>
+                  <time datetime="2026-09">
+                    <svg
+                      class="news-icon news-icon--presentation"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-presentation" width="20" height="20"></use>
+                    </svg>Sep 2026
+                  </time>
                   <p>
                     <a
                       href="https://openreview.net/forum?id=oAEWd7zzCX"
@@ -1047,7 +1126,16 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-09">Sep 2026</time>
+                  <time datetime="2026-09">
+                    <svg
+                      class="news-icon news-icon--service"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-service" width="20" height="20"></use>
+                    </svg>Sep 2026
+                  </time>
                   <p>
                     I am serving as a reviewer for the
                     <a
@@ -1064,7 +1152,16 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-08">Aug 2026</time>
+                  <time datetime="2026-08">
+                    <svg
+                      class="news-icon news-icon--paper"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-paper" width="20" height="20"></use>
+                    </svg>Aug 2026
+                  </time>
                   <p>
                     Our paper
                     <a
@@ -1088,7 +1185,16 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-07">Jul 2026</time>
+                  <time datetime="2026-07">
+                    <svg
+                      class="news-icon news-icon--service"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-service" width="20" height="20"></use>
+                    </svg>Jul 2026
+                  </time>
                   <p>
                     I served on the Scientific Program Committee for
                     <a
@@ -1099,28 +1205,64 @@
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-07">Jul 2026</time>
+                  <time datetime="2026-07">
+                    <svg
+                      class="news-icon news-icon--paper"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-paper" width="20" height="20"></use>
+                    </svg>Jul 2026
+                  </time>
                   <p>
                     CaresAI at SMM4H-HeaRD published in the ACL 2026 workshop
                     proceedings.
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-06">Jun 2026</time>
+                  <time datetime="2026-06">
+                    <svg
+                      class="news-icon news-icon--award"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-award" width="20" height="20"></use>
+                    </svg>Jun 2026
+                  </time>
                   <p>
                     Awarded an ISMB 2026 Conference Fellowship and a BioC 2026
                     Travel Scholarship.
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-06">Jun 2026</time>
+                  <time datetime="2026-06">
+                    <svg
+                      class="news-icon news-icon--presentation"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-presentation" width="20" height="20"></use>
+                    </svg>Jun 2026
+                  </time>
                   <p>
                     Presented absuite in oral sessions at ISMB 2026 and BioC
                     2026.
                   </p>
                 </article>
                 <article>
-                  <time datetime="2026-03">Mar 2026</time>
+                  <time datetime="2026-03">
+                    <svg
+                      class="news-icon news-icon--award"
+                      width="15" height="15" viewBox="0 0 20 20"
+                      aria-hidden="true" focusable="false"
+                      style="vertical-align: -3px; margin-right: 4px"
+                    >
+                      <use href="#news-glyph-award" width="20" height="20"></use>
+                    </svg>Mar 2026
+                  </time>
                   <p>
                     Received the Okwuchukwu Fund Research Award at the
                     University of Nigeria.
